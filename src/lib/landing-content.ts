@@ -101,9 +101,19 @@ export const heroSampleBadge = "Demo profile – sample data";
 export interface Faq {
   question: string;
   answer: string;
-  /** Short label shown beside the question and above the answer, e.g. for provisional copy. */
-  status?: string;
+  /**
+   * Marks placeholder copy that is not final. The FAQ always shows the provisional
+   * label and notice for these answers; remove the flag only when final copy replaces it.
+   */
+  provisional?: true;
 }
+
+/** Flip to true only when the owner has supplied the final, approved privacy policy. */
+export const privacyPolicyFinal = false;
+
+export const provisionalLabel = "Provisional";
+export const provisionalNotice =
+  "Provisional placeholder. This is not a final or approved privacy policy.";
 
 export const faqs: Faq[] = [
   {
@@ -140,6 +150,6 @@ export const faqs: Faq[] = [
     question: "How is my student data kept private?",
     answer:
       "This page is an early preview and does not collect any student data. Accounts, assessments and project uploads are not available yet, and a full privacy policy explaining what is collected and how it is used will be published before they launch. This answer is provisional and will be replaced once the final privacy policy is available.",
-    status: "Provisional",
+    provisional: true,
   },
 ];
