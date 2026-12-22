@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Landing page structure
+- Landing sections live in src/components/landing, one file per section, composed in src/routes/index.tsx; their copy and lists live in src/lib/landing-content.ts. Why: new sections and copy edits stay isolated.
+- Brand colors, gradients, shadows and fonts are tokens in src/styles.css; components use only those tokens. Why: one place to restyle.
