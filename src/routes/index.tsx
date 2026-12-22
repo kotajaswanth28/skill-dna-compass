@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
+import { Faq } from "@/components/landing/Faq";
 import { Features } from "@/components/landing/Features";
 import { Footer } from "@/components/landing/Footer";
 import { Hero } from "@/components/landing/Hero";
@@ -32,6 +33,7 @@ function Index() {
         <Hero />
         <Features />
         <HowItWorks />
+        <Faq />
       </main>
       <Footer />
     </div>

@@ -1,4 +1,4 @@
-import { heroSampleNote, heroSkills } from "@/lib/landing-content";
+import { heroSampleBadge, heroSampleNote, heroSkills } from "@/lib/landing-content";
 
 const RUNGS = 14;
 const HEIGHT = 420;
@@ -49,6 +49,9 @@ export function SkillDnaCard() {
         aria-hidden="true"
       />
       <div className="grid grid-cols-[minmax(0,1fr)_auto] gap-4 rounded-3xl border border-border bg-card/80 p-6 shadow-card backdrop-blur-sm sm:p-7">
+        <p className="col-span-2 justify-self-start rounded-full border border-brand/40 bg-brand/10 px-3 py-1 font-mono text-[11px] font-medium uppercase tracking-widest text-brand">
+          {heroSampleBadge}
+        </p>
         <div className="min-w-0">
           <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
             Sample Skill DNA

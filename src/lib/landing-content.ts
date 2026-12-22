@@ -10,6 +10,7 @@ import {
 export const navLinks = [
   { label: "Features", href: "#features" },
   { label: "How It Works", href: "#how-it-works" },
+  { label: "FAQ", href: "#faq" },
 ] as const;
 
 export interface Feature {
@@ -94,3 +95,48 @@ export const heroSkills = [
 
 export const heroSampleNote =
   "Illustrative example only. The profile and scores shown are placeholders, not real assessment results.";
+
+export const heroSampleBadge = "Demo profile – sample data";
+
+export interface Faq {
+  question: string;
+  answer: string;
+}
+
+export const faqs: Faq[] = [
+  {
+    question: "What is FutureSkills DNA?",
+    answer:
+      "FutureSkills DNA is an AI-powered platform for college students. It helps you discover, evaluate and develop your real-world skills using practical assessments and evidence from the projects you have built.",
+  },
+  {
+    question: "How does the skill assessment work?",
+    answer:
+      "You complete short, hands-on challenges based on realistic scenarios rather than memorised theory. The AI looks at how you approach and solve each task, and adjusts the difficulty as you go, to estimate your level in each skill.",
+  },
+  {
+    question: "What is my Skill DNA?",
+    answer:
+      "Your Skill DNA is a profile of your strengths across technical, analytical and human skills. It is dynamic: it updates whenever you take a new assessment or add new project evidence, so it reflects where you are now.",
+  },
+  {
+    question: "How does skill gap detection work?",
+    answer:
+      "You choose the roles or career paths you are aiming for. FutureSkills DNA compares the skills those roles call for with your current Skill DNA and highlights the skills where you are furthest from the target.",
+  },
+  {
+    question: "How do I interpret my learning roadmap?",
+    answer:
+      "The roadmap is an ordered list of steps, starting with the gaps that matter most for your goals. Each step names the skill it builds and a milestone that shows you have reached it. Treat it as a guide, not a deadline: it adjusts as your Skill DNA changes.",
+  },
+  {
+    question: "What project evidence can I use?",
+    answer:
+      "Anything you have genuinely worked on: coursework and capstone projects, personal or side projects, hackathon builds, internship work you are allowed to share, research and open-source contributions. The AI reviews what you submit for the skills it demonstrates.",
+  },
+  {
+    question: "How is my student data kept private?",
+    answer:
+      "This page is an early preview and does not collect any student data. Accounts, assessments and project uploads are not available yet, and a full privacy policy explaining what is collected and how it is used will be published before they launch.",
+  },
+];
