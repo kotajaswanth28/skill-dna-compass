@@ -25,7 +25,14 @@ export function Faq() {
               className="rounded-2xl border border-border bg-card px-5 last:border-b sm:px-6"
             >
               <AccordionTrigger className="gap-4 py-5 text-left text-base font-semibold hover:no-underline">
-                {faq.question}
+                <span className="flex min-w-0 flex-1 flex-wrap items-center gap-x-3 gap-y-2">
+                  {faq.question}
+                  {faq.status && (
+                    <span className="rounded-full border border-brand/40 bg-brand/10 px-2.5 py-0.5 font-mono text-[11px] font-medium uppercase tracking-widest text-brand">
+                      {faq.status}
+                    </span>
+                  )}
+                </span>
               </AccordionTrigger>
               <AccordionContent className="pb-5 text-sm leading-relaxed text-muted-foreground sm:text-base">
                 {faq.answer}

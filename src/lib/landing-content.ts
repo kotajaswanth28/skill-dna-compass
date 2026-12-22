@@ -101,6 +101,8 @@ export const heroSampleBadge = "Demo profile – sample data";
 export interface Faq {
   question: string;
   answer: string;
+  /** Short label shown beside the question and above the answer, e.g. for provisional copy. */
+  status?: string;
 }
 
 export const faqs: Faq[] = [
@@ -137,6 +139,7 @@ export const faqs: Faq[] = [
   {
     question: "How is my student data kept private?",
     answer:
-      "This page is an early preview and does not collect any student data. Accounts, assessments and project uploads are not available yet, and a full privacy policy explaining what is collected and how it is used will be published before they launch.",
+      "This page is an early preview and does not collect any student data. Accounts, assessments and project uploads are not available yet, and a full privacy policy explaining what is collected and how it is used will be published before they launch. This answer is provisional and will be replaced once the final privacy policy is available.",
+    status: "Provisional",
   },
 ];
