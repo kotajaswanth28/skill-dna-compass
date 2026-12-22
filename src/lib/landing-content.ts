@@ -91,3 +91,6 @@ export const heroSkills = [
   { name: "Communication", value: 64 },
   { name: "System Design", value: 41 },
 ] as const;
+
+export const heroSampleNote =
+  "Illustrative example only. The profile and scores shown are placeholders, not real assessment results.";

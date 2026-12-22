@@ -1,4 +1,4 @@
-import { heroSkills } from "@/lib/landing-content";
+import { heroSampleNote, heroSkills } from "@/lib/landing-content";
 
 const RUNGS = 14;
 const HEIGHT = 420;
@@ -85,6 +85,9 @@ export function SkillDnaCard() {
           <Helix />
         </div>
       </div>
+      <p className="mt-4 text-center text-xs leading-relaxed text-muted-foreground">
+        {heroSampleNote}
+      </p>
     </div>
   );
 }
